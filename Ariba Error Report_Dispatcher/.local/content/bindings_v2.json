@@ -1,0 +1,54 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "CcEmail_Ariba",
+      "id": "assetCcEmail_AribaCcEmail_AribaFalse",
+      "value": {
+        "name": {
+          "defaultValue": "CcEmail_Ariba",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_2",
+      "resource": "asset",
+      "key": "ExceptionEmail_Ariba",
+      "id": "assetExceptionEmail_AribaExceptionEmail_AribaFalse",
+      "value": {
+        "name": {
+          "defaultValue": "ExceptionEmail_Ariba",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "6. Add Queue Item - Document numbers",
+      "activityId": "AddQueueItem_1",
+      "resource": "queue",
+      "key": "Ariba Error Report",
+      "id": "queueAriba Error ReportAriba Error ReportFalse",
+      "value": {
+        "name": {
+          "defaultValue": "Ariba Error Report",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

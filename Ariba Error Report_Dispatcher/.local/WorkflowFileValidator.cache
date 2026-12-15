@@ -1,0 +1,18 @@
+Edge Workflows/Logout Ariba.xaml|639328460756100293
+Core workflows/Upload Queue Item.xaml|638802078836231233
+Edge Workflows/Download Ariba Report.xaml|639112318888407899
+Edge Workflows/Navigate to Reports Page.xaml|638962053580348309
+Framework/CloseAllApplications.xaml|638798847731319677
+Framework/InitAllApplications.xaml|638858064457396784
+Excel workflows/Lookup WE05 and Ariba Report.xaml|638938472686796747
+Framework/KillAllProcesses.xaml|638798682102846028
+Framework/InitAllSettings.xaml|638798523615186056
+Framework/Process.xaml|638937015093551910
+Framework/TakeScreenshot.xaml|638168993940000000
+SAP Workflows/Execute Tcode WE05.xaml|638802184241892979
+Edge Workflows/Ariba Portal Login.xaml|639328452897370942
+Main.xaml|638971578036270061
+Excel workflows/Lookup WE05 file and Ariba SAP  file.xaml|638791724194296803
+Framework/SetTransactionStatus.xaml|638168993940000000
+Framework/GetTransactionData.xaml|638168993940000000
+Framework/RetryCurrentTransaction.xaml|638168993940000000

@@ -1,0 +1,6 @@
+{
+  "Name": "Ariba Error Report - Dispatcher",
+  "ProjectType": "Process",
+  "Description": "Get the list document numbers which are rejected and not delivered. Uploads them as a queue item",
+  "MainFile": "Main.xaml"
+}

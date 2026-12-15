@@ -24290,15 +24290,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\saiprasad\\.nuget\\packages\\": {}
+    "C:\\Users\\AnkushMyadam\\.nuget\\packages\\": {}
   },
   "project": {
     "restore": {
       "projectUniqueName": "Ariba Error Report - Dispatcher",
       "projectName": "Ariba Error Report - Dispatcher",
-      "projectPath": "C:\\GitHubSai\\Ariba-Error-Report\\Ariba Error Report_Dispatcher\\.local",
-      "packagesPath": "C:\\Users\\saiprasad\\.nuget\\packages\\",
-      "outputPath": "C:\\GitHubSai\\Ariba-Error-Report\\Ariba Error Report_Dispatcher\\.local"
+      "projectPath": "C:\\GitHubAnkush\\Ariba-Error-Report\\Ariba Error Report_Dispatcher\\.local",
+      "packagesPath": "C:\\Users\\AnkushMyadam\\.nuget\\packages\\",
+      "outputPath": "C:\\GitHubAnkush\\Ariba-Error-Report\\Ariba Error Report_Dispatcher\\.local",
+      "UsingMicrosoftNETSdk": false,
+      "restoreAuditProperties": {
+        "enableAudit": "False"
+      }
     },
     "frameworks": {
       "net8.0-windows7.0": {
@@ -24347,29 +24351,5 @@
         "#import": []
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Microsoft.Data.SqlClient 5.2.1 depends on Microsoft.Identity.Client (>= 4.60.3) but Microsoft.Identity.Client 4.60.3 was not found. An approximate best match of Microsoft.Identity.Client 4.61.3 was resolved.",
-      "libraryId": "Microsoft.Identity.Client",
-      "targetGraphs": [
-        "net8.0-windows7.0",
-        "net8.0-windows7.0/win-x64"
-      ]
-    },
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "System.Configuration.ConfigurationManager 7.0.0 depends on System.Diagnostics.EventLog (>= 7.0.0) but System.Diagnostics.EventLog 7.0.0 was not found. An approximate best match of System.Diagnostics.EventLog 8.0.0 was resolved.",
-      "libraryId": "System.Diagnostics.EventLog",
-      "targetGraphs": [
-        "net8.0-windows7.0",
-        "net8.0-windows7.0/win-x64"
-      ]
-    }
-  ]
+  }
 }
